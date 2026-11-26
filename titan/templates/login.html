@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>ТИТАН — Вход</title><link rel="stylesheet" href="/assets/css/admin.css"></head>
+<body class="login-page"><main class="login card"><a class="brand" href="/">ТИТАН<span>ПАНЕЛЬ УПРАВЛЕНИЯ</span></a><h1>Вход для владельца</h1><p class="muted">Заявки и контакты доступны только после входа.</p>
+{% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+<form method="post" action="/admin"><input type="hidden" name="csrf" value="{{ csrf }}"><label>Пароль<input name="password" type="password" required maxlength="256" autocomplete="current-password" autofocus></label><button type="submit">Войти</button></form><p class="muted"><a href="/">← На сайт</a></p></main></body></html>
